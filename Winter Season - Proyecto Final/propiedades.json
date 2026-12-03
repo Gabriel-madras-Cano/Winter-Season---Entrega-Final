@@ -1,0 +1,487 @@
+[
+    {
+    "temporada": "primavera",
+    "nombreTemporada": "Primavera",
+    "iconoTemporada": "./img/Logos/primavera-sakura.png",
+    "altIcono": "sakura",
+    "titulo": "Casa Canal de los Tulipanes",
+    "imagen":"./img/Alquileres/Primavera/primavera2.jpg",
+    "ubicacionDestacada": "Ámsterdam, Países Bajos",
+    "ubicacionDetalle": " Barrio Jordaan, frente al canal Prinsengracht.",
+    "caracteristicas":[
+        "Casa histórica estrecha de 3 niveles con fachada clásica de ladrillo.",
+        "Hasta 4 huéspedes (2 habitaciones, 1 baño completo y 1 toilette).",
+        "Grandes ventanales con vista al canal, cocina moderna integrada.",
+        "Smart TV y préstamo de 2 bicicletas de paseo."
+        ],
+    "precio": "USD 230/por noche",
+    "oferta": "(Con oferta de temporada: USD 1.450/semana. Incluye limpieza e impuestos locales).",
+    "enlaceReserva": "reservaciones.html"
+    },
+    
+    {
+    "temporada": "primavera",
+    "nombreTemporada": "Primavera",
+    "iconoTemporada": "./img/Logos/primavera-sakura.png",
+    "altIcono": "sakura",
+    "titulo": "Departamento de Montmartre",
+    "imagen": "./img/Alquileres/Primavera/primavera4.jfif",
+    "ubicacionDestacada": "París, Francia",
+    "ubicacionDetalle": " Distrito 18, Montmartre (a 3 cuadras de la Basílica del Sagrado Corazón).",
+    "caracteristicas":[
+        "Edificio clásico estilo Haussmann (4to piso con ascensor).",
+        "Hasta 3 huéspedes (1 habitación principal + sofá cama en living, 1 baño).",
+        "Balcón ideal para desayunar al aire libre, pisos de parqué, luz natural todo el día.",
+        "Cocina equipada y cafetera espresso y Wi-Fi."
+    ],
+    "precio": "USD 210/por noche",
+    "oferta": "(Oferta de primavera: 15% de descuento para parejas. Incluye ropa blanca y limpieza final).",
+    "enlaceReserva": "reservaciones.html"
+    },
+
+    {
+    "temporada": "primavera",
+    "nombreTemporada": "Primavera",
+    "iconoTemporada": "./img/Logos/primavera-sakura.png",
+    "altIcono": "sakura",
+    "titulo": "Loft Jardines de Kioto",
+    "imagen": "./img/Alquileres/Primavera/primavera1.jpg",
+    "ubicacionDestacada": "Kioto, Japón",
+    "ubicacionDetalle": " Distrito de Higashiyama (a 5 minutos a pie del templo Kiyomizu-dera).",
+    "caracteristicas":[
+        "Edificio boutique de arquitectura tradicional renovada.",
+        "Hasta 2 huéspedes (1 baño estilo japonés con bañera de madera hinoki).",
+        "Con vista directa a un parque de cerezos en flor, climatización inteligente.",
+        "Incluye una cocina minimalista equipada, lavadora-secadora y Wi-Fi."
+    ],
+    "precio": "USD 185/por noche",
+    "oferta": "(Oferta de primavera: 15% de descuento en estadías de 5 noches o más. Incluye limpieza final).",
+    "enlaceReserva": "reservaciones.html"
+    },
+
+    {
+    "temporada": "primavera",
+    "nombreTemporada": "Primavera",
+    "iconoTemporada": "./img/Logos/primavera-sakura.png",
+    "altIcono": "sakura",
+    "titulo": "Villa Toscana de los Cipreses",
+    "imagen": "./img/Alquileres/Primavera/primavera3.jpg",
+    "ubicacionDestacada": "San Gimignano, Toscana, Italia ",
+    "ubicacionDetalle": "Zona rural panorámica.",
+    "caracteristicas":[
+        "Casa de campo restaurada de piedra con techo de tejas (planta baja y primer piso).",
+        "Hasta 6 huéspedes (3 habitaciones, 2 baños).",
+        "Vista a los viñedos verdes, jardín amplio con olivos, cocina rústica completa.",
+        "Parrilla exterior de piedra y estacionamiento privado gratuito."
+    ],
+    "precio": "USD 260/por noche",
+    "oferta": "(Oferta de primavera: 20% de descuento con estadías mínimas de 3 noches).",
+    "enlaceReserva": "reservaciones.html"
+    },
+
+    {
+    "temporada": "primavera",
+    "nombreTemporada": "Primavera",
+    "iconoTemporada": "./img/Logos/primavera-sakura.png",
+    "altIcono": "sakura",
+    "titulo": "Machiya Jardín de Cerezos",
+    "imagen": "./img/Alquileres/Primavera/primavera5.jpg",
+    "ubicacionDestacada": "Higashiyama-ku, Kioto, Japón",
+    "ubicacionDetalle": "A pasos del santuario Yasaka y el paseo de los cerezos.",
+    "caracteristicas": [
+      "Casa tradicional japonesa (machiya) de madera restaurada con 2 niveles.",
+      "Hasta 4 huéspedes (1 dormitorio con tatami y futones, y 1 dormitorio occidental).",
+      "Patio interior privado con estanque koi y arce japonés.",
+      "Baño estilo onsen con bañera de ciprés hinoki y cocina moderna."
+    ],
+    "precio": "USD 240/por noche",
+    "oferta": "(Incluye ceremonia de té y limpieza).",
+    "enlaceReserva": "reservaciones.html"
+  },
+
+  {
+    "temporada": "primavera",
+    "nombreTemporada": "Primavera",
+    "iconoTemporada": "./img/Logos/primavera-sakura.png",
+    "altIcono": "sakura",
+    "titulo": "Villa Esmeralda sobre el Agua",
+    "imagen": "./img/Alquileres/Primavera/primavera6.jpg",
+    "ubicacionDestacada": "Bora Bora, Polinesia Francesa",
+    "ubicacionDetalle": "Laguna privada Motu Piti Aau.",
+    "caracteristicas": [
+        "Bungalow de madera exótica y techo de hojas de pandanus construido sobre pilotes en el mar.",
+        "Hasta 2 huéspedes (1 suite principal amplia, 1 baño).",
+        "Deck solárium con reposeras, aire acondicionado y servicio de traslado en bote.",
+        "Incluye cocina diaria, Wi-Fi y cenas privadas."
+    ],
+    "precio": "USD 520/por noche",
+    "oferta": "(Incluye equipo de snorkel, kayaks y equipo de buceo).",
+    "enlaceReserva": "reservaciones.html"
+  },
+
+
+
+
+  {
+    "temporada": "otono",
+    "nombreTemporada": "Otoño",
+    "iconoTemporada": "./img/Logos/otonio.png",
+    "altIcono": "otoño",
+    "titulo": "Casona de los Viñedos",
+    "imagen": "./img/Alquileres/Otonio/otonio3.jpg",
+    "ubicacionDestacada": "Valle de Uco, Mendoza, Argentina",
+    "ubicacionDetalle": "Tunuyán, frente a la Cordillera de los Andes.",
+    "caracteristicas": [
+      "Casa de campo rodeada de álamos dorados y vides en época de cosecha.",
+      "Hasta 5 huéspedes (2 habitaciones, 2 baños y galería con parrilla).",
+      "Cava subterránea con selección de vinos locales.",
+      "Bicicletas de montaña y acceso libre a senderos de la finca."
+    ],
+    "precio": "USD 180/por noche",
+    "oferta": "(Con oferta de temporada: USD 1.150/semana. Incluye degustación y limpieza).",
+    "enlaceReserva": "reservaciones.html"
+  },
+
+  {
+    "temporada": "otono",
+    "nombreTemporada": "Otoño",
+    "iconoTemporada": "./img/Logos/otonio.png",
+    "altIcono": "otoño",
+    "titulo": "Refugio Bosque de Arce",
+    "imagen": "./img/Alquileres/Otonio/otonio4.jpg",
+    "ubicacionDestacada": "Stowe, Vermont, Estados Unidos",
+    "ubicacionDetalle": "Camino de montaña en plena ruta del follaje otoñal.",
+    "caracteristicas": [
+      "Cabaña clásica de madera estilo Nueva Inglaterra.",
+      "Hasta 4 huéspedes (2 dormitorios en planta alta y 1 baño y medio).",
+      "Porche delantero con mecedoras y fogón exterior en el jardín.",
+      "Cocina completa y biblioteca acogedora junto a la estufa."
+    ],
+    "precio": "USD 205/por noche",
+    "oferta": "(Con oferta de temporada: USD 1.290/semana. Incluye leña y limpieza final).",
+    "enlaceReserva": "reservaciones.html"
+  },
+
+  {
+    "temporada": "otono",
+    "nombreTemporada": "Otoño",
+    "iconoTemporada": "./img/Logos/otonio.png",
+    "altIcono": "otoño",
+    "titulo": "Casa Acantilado del Egeo",
+    "imagen": "https://i.postimg.cc/gjCv5Nw0/favorito1.png",
+    "ubicacionDestacada": "Oia, Santorini, Grecia",
+    "ubicacionDetalle": " - Zona del acantilado con vista directa a la caldera.",
+    "caracteristicas": [
+        "Villa tradicional cicládica excavada en la roca volcánica (2 niveles).",
+        "Hasta 4 huéspedes (2 habitaciones en suite, 2 baños).",
+        "Piscina infinita privada climatizada, terraza panorámica blanca.",
+        "Aire acondicionado, cocina equipada y Wi-Fi."
+    ],
+    "precio": "USD 390/por noche",
+    "oferta": "(Incluye desayuno continental diario y limpieza).",
+    "enlaceReserva": "reservaciones.html"
+  },
+
+  {
+    "temporada": "otono",
+    "nombreTemporada": "Otoño",
+    "iconoTemporada": "./img/Logos/otonio.png",
+    "altIcono": "otoño",
+    "titulo": "Penthouse Skyline Manhattan",
+    "imagen": "./img/Alquileres/Otonio/otonio2.jpg",
+    "ubicacionDestacada": "Nueva York, E.E.U.U.",
+    "ubicacionDetalle": "- Midtown Manhattan (a 2 cuadras de Bryant Park).",
+    "caracteristicas":[
+        "Rascacielos moderno de cristal con conserjería y seguridad 24hs.",
+        "Hasta 4 huéspedes (piso 32 con ascensor privado, 2 habitaciones, 2 baños y medio).",
+        "Balcón privado en altura, gimnasio en el edificio.",
+        "Cocina gourmet y sistema de domótica."
+    ],
+    "precio": "USD 450/por noche",
+    "oferta": "(Estadía mínima de 3 noches. Impuestos incluidos).",
+    "enlaceReserva": "reservaciones.html"
+  },
+
+  {
+    "temporada": "otono",
+    "nombreTemporada": "Otoño",
+    "iconoTemporada": "./img/Logos/otonio.png",
+    "altIcono": "otoño",
+    "titulo": "Casa Piedra del Valle",
+    "imagen": "./img/Alquileres/Otonio/otonio5.jpg",
+    "ubicacionDestacada": "Glencoe, Tierras Altas, Escocia",
+    "ubicacionDetalle": "Junto al río Coe, rodeada de colinas cobrizas.",
+    "caracteristicas": [
+      "Cottage histórico de piedra con techos de pizarra y vigas vistas.",
+      "Hasta 4 huéspedes (2 habitaciones dobles y 1 baño con bañera).",
+      "Estufa a leña tradicional en el salón principal.",
+      "Ideal para senderismo, fotografía y observación de fauna."
+    ],
+    "precio": "USD 215/por noche",
+    "oferta": "(Incluye calefacción y limpieza).",
+    "enlaceReserva": "reservaciones.html"
+  },
+
+  {
+    "temporada": "otono",
+    "nombreTemporada": "Otoño",
+    "iconoTemporada": "./img/Logos/otonio.png",
+    "altIcono": "otoño",
+    "titulo": "Chalet Lago Meliquina",
+    "imagen": "./img/Alquileres/Otonio/otonio6.jpg",
+    "ubicacionDestacada": "Villa Lago Meliquina, Neuquén, Argentina",
+    "ubicacionDetalle": "Rodeado de lengas y ñires teñidos de rojo y ocre.",
+    "caracteristicas": [
+      "Casa autosustentable de madera nativa con grandes ventanales.",
+      "Hasta 4 huéspedes (2 habitaciones y 1 baño completo).",
+      "Salamandra a leña, deck con vista al lago y muelle cercano.",
+      "Kayaks disponibles y senderos tranquilos para caminar."
+    ],
+    "precio": "USD 165/por noche",
+    "oferta": "(Con oferta de temporada: USD 1.050/semana. Incluye leña y limpieza).",
+    "enlaceReserva": "reservaciones.html"
+  },
+
+
+
+  {
+    "temporada": "invierno",
+    "nombreTemporada": "Invierno",
+    "iconoTemporada": "./img/Logos/invierno.png",
+    "altIcono": "invierno",
+    "titulo": "Refugio Alpino ''El Mirador'' ",
+    "imagen": "./img/Alquileres/Invierno/invierno1.jpg",
+    "ubicacionDestacada": "Zermatt, Suiza",
+    "ubicacionDetalle": "Barrio Winkelmatten (a 300 metros del teleférico Matterhorn Express).",
+    "caracteristicas":[
+        "Chalet alpino tradicional de madera y piedra de 3 niveles.",
+        "Hasta 6 huéspedes (3 habitaciones, 2 baños).",
+        "Calefacción central por losa radiante, chimenea a leña, sala guarda-esquíes con secador de botas.",
+        "Balcón panorámico y cocina equipada."
+    ],
+    "precio": "USD 320/por noche",
+    "oferta": "(Estadía mínima de 3 noches. Incluye leña y servicio de limpieza.)",
+    "enlaceReserva":"reservaciones.html"
+  },
+
+  {
+    "temporada": "invierno",
+    "nombreTemporada": "Invierno",
+    "iconoTemporada": "./img/Logos/invierno.png",
+    "altIcono": "invierno",
+    "titulo": "Cabaña Alpina Los Pinos",
+    "imagen": "https://i.postimg.cc/vT49LZr5/invierno2.avif",
+    "ubicacionDestacada": "San Carlos de Bariloche, Argentina",
+    "ubicacionDetalle": "Villa Catedral, a 300 metros de los medios de elevación.",
+    "caracteristicas": [
+      "Cabaña de troncos y piedra de 2 plantas con hogar a leña.",
+      "Hasta 6 huéspedes (3 habitaciones y 2 baños completos).",
+      "Calefacción por losa radiante y guarda-esquíes privado.",
+      "Vista panorámica al cerro y cochera cubierta."
+    ],
+    "precio": "USD 210/por noche",
+    "oferta": "(Incluye leña y servicio de limpieza).",
+    "enlaceReserva": "reservaciones.html"
+  },
+
+  {
+    "temporada": "invierno",
+    "nombreTemporada": "Invierno",
+    "iconoTemporada": "./img/Logos/invierno.png",
+    "altIcono": "invierno",
+    "titulo": "Chalet Mirador de Zermatt",
+    "imagen": "https://i.postimg.cc/LXYLjsBZ/invierno3.jpg",
+    "ubicacionDestacada": "Zermatt, Valais, Suiza",
+    "ubicacionDetalle": "Barrio Winkelmatten, frente al monte Cervino.",
+    "caracteristicas": [
+      "Chalet alpino de madera con amplios balcones orientados al sur.",
+      "Hasta 4 huéspedes (2 suites + baño privado).",
+      "Cocina completa equipada, Sauna finlandés interior y chimenea central.",
+      "Acceso directo a pistas y traslado eléctrico desde la estación."
+    ],
+    "precio": "USD 340/por noche",
+    "oferta": "(Incluye pases de bus local y limpieza).",
+    "enlaceReserva": "reservaciones.html"
+  },
+  
+  {
+    "temporada": "invierno",
+    "nombreTemporada": "Invierno",
+    "iconoTemporada": "./img/Logos/invierno.png",
+    "altIcono": "invierno",
+    "titulo": "Iglú Cristal Aurora Boreal",
+    "imagen": "./img/Alquileres/Invierno/invierno4.jpg",
+    "ubicacionDestacada": "Rovaniemi, Laponia, Finlandia",
+    "ubicacionDetalle": "Bosque ártico, a 15 km del Círculo Polar.",
+    "caracteristicas": [
+      "Cabaña con techo panorámico de vidrio térmico anti-escarcha.",
+      "Hasta 2 huéspedes (1 cama king-size ajustable bajo las estrellas).",
+      "Baño privado con ducha de lluvia y piso calefaccionado.",
+      "Desayuno nórdico incluido y préstamo de raquetas de nieve."
+    ],
+    "precio": "USD 390/por noche",
+    "oferta": "(Incluye trineo, servicio al cuarto y limpieza diaria).",
+    "enlaceReserva": "reservaciones.html"
+  },
+
+  {
+    "temporada": "invierno",
+    "nombreTemporada": "Invierno",
+    "iconoTemporada": "./img/Logos/invierno.png",
+    "altIcono": "invierno",
+    "titulo": "Refugio Nevado Aspen",
+    "imagen": "./img/Alquileres/Invierno/invierno5.jpg",
+    "ubicacionDestacada": "Aspen, Colorado, Estados Unidos",
+    "ubicacionDetalle": "A pie de pista en Snowmass Village.",
+    "caracteristicas": [
+      "Residencia de montaña con salida ski-in/ski-out directa.",
+      "Hasta 8 huéspedes (4 habitaciones en suite y sala de juegos).",
+      "Jacuzzi exterior climatizado en terraza con vista al bosque.",
+      "Cocina gourmet equipada y servicio de traslado al centro."
+    ],
+    "precio": "USD 420/por noche",
+    "oferta": "(Incluye leña y limpieza).",
+    "enlaceReserva": "reservaciones.html"
+  },
+
+  {
+    "temporada": "invierno",
+    "nombreTemporada": "Invierno",
+    "iconoTemporada": "./img/Logos/invierno.png",
+    "altIcono": "invierno",
+    "titulo": "Lodge Nieve de Niseko",
+    "imagen": "./img/Alquileres/Invierno/invierno6.jpg",
+    "ubicacionDestacada": "Niseko, Hokkaido, Japón",
+    "ubicacionDetalle": "Hirafu, con vista al monte Yotei.",
+    "caracteristicas": [
+      "Lodge contemporáneo de cedro japonés con grandes ventanales.",
+      "Hasta 6 huéspedes (3 dormitorios y 2 baños con ducha tipo lluvia).",
+      "WI-FI de alta velocidad, sala de secado para equipos de snowboard y esquí.",
+      "A 5 minutos caminando de aguas termales onsen y restaurantes."
+    ],
+    "precio": "USD 310/por noche",
+    "oferta": "(Incluye traslado desde estación y limpieza).",
+    "enlaceReserva": "reservaciones.html"
+  },
+
+
+
+
+  {
+    "temporada": "verano",
+    "nombreTemporada": "Verano",
+    "iconoTemporada": "./img/Logos/verano.png",
+    "altIcono": "verano",
+    "titulo": "Casa Acantilado del Egeo",
+    "imagen": "./img/Alquileres/Verano/verano1.jpg",
+    "ubicacionDestacada": "Oia, Santorini, Grecia",
+    "ubicacionDetalle": "Sobre el acantilado con vista directa a la caldera.",
+    "caracteristicas": [
+      "Arquitectura cicládica blanca excavada en la roca volcánica.",
+      "Hasta 2 huéspedes (1 suite principal con jacuzzi exterior).",
+      "Terraza solárium privada con reposeras y pérgola.",
+      "Desayuno mediterráneo servido cada mañana en la terraza."
+    ],
+    "precio": "USD 280/por noche",
+    "oferta": "(Incluye traslados y limpieza).",
+    "enlaceReserva": "reservaciones.html"
+  },
+  {
+    "temporada": "verano",
+    "nombreTemporada": "Verano",
+    "iconoTemporada": "./img/Logos/verano.png",
+    "altIcono": "verano",
+    "titulo": "Bungalow Laguna Turquesa",
+    "imagen": "./img/Alquileres/Verano/verano2.jpg",
+    "ubicacionDestacada": "Tulum, Quintana Roo, México",
+    "ubicacionDetalle": "Zona Hotelera Sur, acceso directo a playa de arena blanca.",
+    "caracteristicas": [
+    "Bungalow ecológico de madera tropical con techo de palapa.",
+    "Hasta 4 huéspedes (2 habitaciones con aire acondicionado y mosquiteros).",
+    "Deck privado con hamacas paraguayas y ducha exterior.",
+    "Kayaks, tablas de paddle surf y bicicletas incluidas."
+    ],
+    "precio": "USD 240/por noche",
+    "oferta": "(Incluye impuestos locales y limpieza).",
+    "enlaceReserva": "reservaciones.html"
+  },
+
+  {
+    "temporada": "verano",
+    "nombreTemporada": "Verano",
+    "iconoTemporada": "./img/Logos/verano.png",
+    "altIcono": "verano",
+    "titulo": "Villa Costa Esmeralda",
+    "imagen": "./img/Alquileres/Verano/verano3.jpg",
+    "ubicacionDestacada": "Costa Esmeralda, Buenos Aires, Argentina",
+    "ubicacionDetalle": "Barrio Marítimo II, a 150 metros de la playa.",
+    "caracteristicas": [
+        "Casa moderna de hormigón y madera rodeada de pinos.",
+        "Hasta 6 huéspedes (3 dormitorios y 2 baños completos).",
+        "Galería semicubierta con parrilla, piscina y jardín cerrado.",
+        "Wi-Fi fibra óptica, Smart TV y equipamiento de playa."
+    ],
+    "precio": "USD 220/por noche",
+    "oferta": "(Estadía mínima de 3 días. Incluye mantenimiento de piscina y limpieza).",
+    "enlaceReserva": "reservaciones.html"
+  },
+  {
+    "temporada": "verano",
+    "nombreTemporada": "Verano",
+    "iconoTemporada": "./img/Logos/verano.png",
+    "altIcono": "verano",
+    "titulo": "Terraza Costa Amalfitana",
+    "imagen": "./img/Alquileres/Verano/verano4.jpg",
+    "ubicacionDestacada": "Positano, Campania, Italia",
+    "ubicacionDetalle": "A 5 minutos de la playa Spiaggia Grande.",
+    "caracteristicas": [
+        "Departamento luminoso con pisos de cerámica pintada a mano.",
+        "Hasta 4 huéspedes (2 habitaciones dobles y 2 baños).",
+        "Amplia terraza con limoneros y vista abierta al mar Tirreno.",
+        "Aire acondicionado en todos los ambientes y cocina equipada."
+    ],
+    "precio": "USD 295/por noche",
+    "oferta": "(Incluye impuestos locales y limpieza).",
+    "enlaceReserva": "reservaciones.html"
+  },
+
+  {
+    "temporada": "verano",
+    "nombreTemporada": "Verano",
+    "iconoTemporada": "./img/Logos/verano.png",
+    "altIcono": "verano",
+    "titulo": "Villa Bahía de Búzios",
+    "imagen": "./img/Alquileres/Verano/verano5.jpg",
+    "ubicacionDestacada": "Armação dos Búzios, Río de Janeiro, Brasil",
+    "ubicacionDetalle": "Praia de Ferradura, rodeada de vegetación tropical.",
+    "caracteristicas": [
+        "Casa amplia con piscina infinita y quincho con churrasquera.",
+        "Hasta 6 huéspedes (3 suites con balcón y vista al mar).",
+        "Sala de estar integrada al jardín y estacionamiento para 2 autos.",
+        "Servicio de limpieza día por medio y ropa blanca incluida."
+    ],
+    "precio": "USD 250/por noche",
+    "oferta": "(Estadía mínima de 2 días. Incluye mantenimiento y servicios de limpieza).",
+    "enlaceReserva": "reservaciones.html"
+  },
+  
+  {
+    "temporada": "verano",
+    "nombreTemporada": "Verano",
+    "iconoTemporada": "./img/Logos/verano.png",
+    "altIcono": "verano",
+    "titulo": "Casa Blanca del Algarve",
+    "imagen": "./img/Alquileres/Verano/verano6.jpg",
+    "ubicacionDestacada": "Lagos, Algarve, Portugal",
+    "ubicacionDetalle": "Cerca de las formaciones rocosas de Ponta da Piedade.",
+    "caracteristicas": [
+        "Villa mediterránea encalada con patio andaluz y fuente.",
+        "Hasta 4 huéspedes (2 habitaciones, 1 baño completo y 1 toilette).",
+        "Azotea chill-out para ver el atardecer sobre el Atlántico.",
+        "Préstamo de sombrillas, conservadora y equipo de snorkel."
+    ],
+    "precio": "USD 210/por noche",
+    "oferta": "(Incluye impuestos y limpieza final).",
+    "enlaceReserva": "reservaciones.html"
+  }
+]

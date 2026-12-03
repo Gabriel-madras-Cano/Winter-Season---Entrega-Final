@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe" crossorigin="anonymous">
+    <!--Fuentes de Google Fonts-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Trade+Winds&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Overpass:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <!--Hoja de estilos-->
+    <link rel="shortcut icon" href="./img/Logos/Winter Season-logo.png" type="image/x-icon">
+    <link rel="stylesheet" href="Estilos/styles.css">
+    <link rel="stylesheet" href="Estilos/temporadas.css">
+    <link rel="stylesheet" href="Estilos/contacto.css">
+    <title>Contacto</title>
+</head>
+<body>
+<!--Header y NavBar para el index (podría ser mejor pero no sé como hacerlo todavía)-->
+    <header class="cabecera">
+        <div class="cabecera-contenedor">
+          <nav class="menu-navegacion">
+            <ul class="menu-lista">
+                <li class="menu-enlace"><a href="index.html" class="menu-enlace"> <img class="menu-icono" src="img/Logos/hogar.png" alt="Inicio">Home</a></li>
+                <li class="menu-enlace">  <a class="menu-enlace" href="reservaciones.html"> <img class="menu-icono" src="img/Logos/calendario.png" alt="Reservaciones"> Reservaciones</a></li>
+                <li class="menu-enlace">  <a class="menu-enlace" href="nosotros.html"> <img class="menu-icono" src="img/Logos/sobre-nosotros.png" alt="Destinos"> Nosotros</a></li>
+                <li class="menu-enlace">  <a class="menu-enlace activo" href="contacto.html"> <img class="menu-icono" src="img/Logos/contact-us.png" alt="Contacto"> Contacto</a></li>
+                <li> 
+                    <button class="btn-solid boton-navbar theme-primary" type="button" data-bs-toggle="menu" aria-expanded="false">
+                        TEMPORADAS
+                    </button>
+                    <div class="menu">
+                        <a class="menu-item" href="temporadas.html?estacion=invierno">INVIERNO</a>
+                        <a class="menu-item" href="temporadas.html?estacion=primavera">PRIMAVERA</a>
+                        <a class="menu-item" href="temporadas.html?estacion=verano">VERANO</a>
+                        <a class="menu-item" href="temporadas.html?estacion=otono">OTOÑO</a>
+                    </div>
+                </li>
+            </ul>
+          </nav>
+        </div>
+        <h1 class="titulo cabecera-titulo">Hotelería y Hospedaje<br> <span class="titulo-resaltar">Winter Season</span></h1>  
+    </header>
+    <main>
+        <section class="contenedor-del-titulo">
+            <h2 class="titulo-contacto">Contacto y Asesoramiento Profesional</h2>
+            <p class="parrafo">Escríbenos y nuestra gente ofrecerá su ayuda o asesoramiento para ayudarte a encontrar tu destino ideal.</p>
+        </section>
+<!--Inicio del formulario de contacto-->
+        <section class="contenedor-formulario dos-columnas">
+            <form action="#" method="post">
+                <!--Título y párrafo-->
+                <h3 class="formulario-titulo">Tus Datos</h3>
+                <p class="parrafo-formulario">Escribe tus datos, haz tu consulta o contáctanos a través de cualquiera de nuestras redes sociales para ayudarte con lo que necesites.</p>
+                <!--Aquí comienza el formulario...-->
+                <div class="campo-item">
+                    <label for="nombre">Nombre y Apellido</label>
+                    <input type="text" id="nombre" autocomplete="text" placeholder="Ej: José Martín" required>
+                </div>
+                <div class="campo-item">
+                    <label for="mail">Tu Email</label>
+                    <input type="email" id="mail" autocomplete="email" placeholder="tucorreo@mailcom" required>
+                </div>
+                <div class="campo-item">
+                    <label for="telef">Celular</label>
+                    <input type="tel" autocomplete="tel" id="telef" placeholder="+001122334455">
+                </div>
+                <!--Dos columnas para el select-->
+                <div class="dos-columnas">
+                    <div class="campo-item">
+                        <label class="select-option">Asunto</label>
+                        <select name="select" id="selecionar-asunto">
+                            <option value="" disabled selected>Elige una opción...</option>
+                            <option value="consulta">Consulta</option>
+                            <option value="asesoramiento">Asesoramiento</option>
+                            <option value="reclamo">Reclamos</option>
+                            <option value="ayuda">Ayuda</option>
+                            <option value="disponibilidad">Consultar Disponibilidad</option>
+                            <option value="devolucion">Solicitar Devolución</option>
+                        </select>
+                    </div>
+                    <div class="campo-item">
+                        <label class="select-option">Temporadas</label>
+                        <select name="select" id="selecionar-temporada">
+                            <option value="" disabled selected>Elige tu temporada...</option>
+                            <option value="invierno">Invierno</option>
+                            <option value="verano">Verano</option>
+                            <option value="primavera">Primavera</option>
+                            <option value="otono">Otoño</option>
+                        </select>
+                    </div>
+                </div>
+                <!--Fin de las dos columnas-->
+
+                <div class="campo-item">
+                    <label  class="select-option" for="huespedes">Huéspedes <small>(Opcional)</small></label>
+                    <input type="number" id="huespedes" name="huespedes" min="1" max="20" placeholder="Ej: 2">
+                </div>
+                <div class="campo-item">
+                    <label for="mensaje">Contanos qué estás buscando</label>
+                    <textarea id="mensaje" name="mensaje" rows="4" placeholder="Ej: Buscamos una cabaña con chimenea para 4 personas en julio..."></textarea>
+                </div>
+                <div class="campo-btn">
+                    <button type="submit" class="boton">ENVIAR</button>
+                    <button type="reset" class="boton boton-rojo">LIMPIAR CAMPOS</button>
+                </div>
+                <!--Aquí termina el formulario-->
+            </form>
+            <div class="contenedor-info">
+                <img src="https://i.postimg.cc/TPHJP3B8/Cabana-de-esqui-huntsville.jpg" class="img-de-winter-season" alt="home">
+                <div class="campo-info"><img src="./img/Logos/mensaje.png" class="logo-info" alt="mensaje">contacto-seasonwinter@mail.com<p class="parrafo-formulario"></p></div>
+                <div class="campo-info"><img src="./img/Logos/llamada.png" class="logo-info" alt="llamada">+591 221 3114<p class="parrafo-formulario"></p></div>
+                <div class="campo-info"><img src="./img/Logos/marcador-de-posicion.png" class="logo-info" alt="ubicacion">Estamos en CABA: Buenos Aires, Argentina.<p class="parrafo-formulario"></p></div>
+            </div>
+        </section>
+    </main>
+<!--SECCIÓN  DE REDES SOCIALES-->    
+<section class="seccion-redes">
+  <div class="redes-contenido">
+    <h3>Explorá más destinos en nuestras redes</h3>
+    <p>Mirá recorridos en video y fotos exclusivas de cada temporada.</p>
+    
+    <div class="redes-botones">
+      <ul class="redes-fila">
+        <li><a class="li-item" href="https://youtu.be/-YSyuikfIR0?si=ZTbdI22NJo0J1rrN" target="_blank"><img  src="./img/Logos/youtube.png" alt="Youtube"></a></li>
+        <li><a class="li-item" href="https://www.instagram.com/popular/vacaciones-de-invierno-argentina/" target="_blank"><img  src="./img/Logos/instagram.png" alt="Instagram"></a></li>
+        <li><a class="li-item" href="https://www.facebook.com/thewinterbreak/" target="_blank"><img src="./img/Logos/facebook.png" alt="Facebook"></a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+<!--FIN DE LA SECCIÓN DE REDES SOCIALES-->
+
+<footer class="pie">
+        <p>Winter Season 2026° - Todos los derechos reservados - Gabriel Aquino</p>
+    </footer>
+    <script src="./Scripts/temporada.js"></script>
+    <script src="./Scripts/formulario.js"></script>
+    <!-- Bootstrap JS -->
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-1a/pXj49ZQ1aHEmrJ+gMw1otqoVsYwlEnlD8mIfY2TV03r20Y0CN7uqx1tQogjPL" crossorigin="anonymous"></script>
+</body>
+</html>

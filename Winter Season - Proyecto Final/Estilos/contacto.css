@@ -1,0 +1,91 @@
+@import url(styles.css);
+
+.contenedor-del-titulo{
+    color: var(--color-texto);
+    text-align: center;
+    margin: 3rem 2rem;
+}
+.titulo-contacto{
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    font-weight: bold;
+}
+.parrafo{
+    font-size: 1.4rem;
+}
+.formulario-titulo{
+    text-align: center;
+    font-weight: bolder;
+    font-size: 2.3rem;
+}
+.contenedor-formulario{
+    color: var(--color-texto);
+    margin: 1rem 3rem;
+    background-color:  rgb(254, 252, 247);
+    padding: 1rem;
+    border-radius: 5px;
+}
+.contenedor-formulario form{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    justify-content: space-evenly;
+    align-items: left;
+    border: 1px solid rgb(219, 219, 219);
+    border-radius: 5px;
+    padding-left: 1rem;
+}
+.dos-columnas{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+.boton-rojo{
+    background-color: #e63946;;
+    color: rgb(235, 230, 225);
+}
+.boton-rojo:hover{
+    background-color: #b71c1c;
+    color: #ffffff;
+}
+.contenedor-info{
+    display: flex;
+    flex-direction: column;
+    align-items: left;
+    gap: 0.5rem;
+}
+.campo-info{
+    display: flex;
+    flex-direction: row;
+    gap: 0.5rem;
+    margin: 1.5rem  0.5rem 1rem 2rem;
+    justify-content: left;
+    text-align: left;
+    align-items: center;
+}
+.img-de-winter-season{
+    max-width: 700px;
+    height: auto;
+    border-radius: 10px;
+}
+.logo-info{
+    max-width: 40px;
+    height: auto;
+}
+.campo-btn{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+.campo-btn .boton:hover{
+    transform: scale(1.07);
+    transition: all 0.3s ease-in-out;
+}
+@media (max-width: 760px){
+    .titulo-contacto{
+        font-size: 2rem;
+    }
+    .parrafo{
+        font-size: 1.05rem;
+    }
+}

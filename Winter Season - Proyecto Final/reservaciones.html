@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe" crossorigin="anonymous">
+    <!--Fuentes de Google Fonts-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Trade+Winds&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Overpass:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <!--Hoja de estilos-->
+    <link rel="shortcut icon" href="./img/Logos/Winter Season-logo.png" type="image/x-icon">
+    <link rel="stylesheet" href="Estilos/styles.css">
+    <link rel="stylesheet" href="Estilos/reservaciones.css">
+    <link rel="stylesheet" href="Estilos/temporadas.css">
+    <title>Reservaciones</title>
+</head>
+<body>
+<!--Header y NavBar para el index (podría ser mejor pero no sé como hacerlo todavía)-->
+    <header class="cabecera">
+        <div class="cabecera-contenedor">
+          <nav class="menu-navegacion">
+            <ul class="menu-lista">
+                <li class="menu-enlace"><a href="index.html" class="menu-enlace"> <img class="menu-icono" src="img/Logos/hogar.png" alt="Inicio">Home</a></li>
+                <li class="menu-enlace">  <a class="menu-enlace activo" href="reservaciones.html"> <img class="menu-icono" src="img/Logos/calendario.png" alt="Reservaciones"> Reservaciones</a></li>
+                <li class="menu-enlace">  <a class="menu-enlace" href="nosotros.html"> <img class="menu-icono" src="img/Logos/sobre-nosotros.png" alt="Destinos"> Nosotros</a></li>
+                <li class="menu-enlace">  <a class="menu-enlace" href="contacto.html"> <img class="menu-icono" src="img/Logos/contact-us.png" alt="Contacto"> Contacto</a></li>
+                <li> 
+                    <button class="btn-solid boton-navbar theme-primary" type="button" data-bs-toggle="menu" aria-expanded="false">
+                        TEMPORADAS
+                    </button>
+                    <div class="menu">
+                        <a class="menu-item" href="temporadas.html?estacion=invierno">INVIERNO</a>
+                        <a class="menu-item" href="temporadas.html?estacion=primavera">PRIMAVERA</a>
+                        <a class="menu-item" href="temporadas.html?estacion=verano">VERANO</a>
+                        <a class="menu-item" href="temporadas.html?estacion=otono">OTOÑO</a>
+                    </div>
+                </li>
+            </ul>
+          </nav>
+        </div>
+        <h1 class="titulo cabecera-titulo">Hotelería y Hospedaje<br> <span class="titulo-resaltar">Winter Season</span></h1>  
+    </header>
+<!--Contenido principal de la página en desarrollo-->
+    <main>
+        <h2 class="titulo-reservaciones">TUS RESERVACIONES</h2>
+        <!--Aviso de hibernación y falta de contenido-->
+        <section class="seccion-reservaciones">
+            <div class="aviso">
+                <img  class="logo-aviso" src="./img/Logos/hibernar1.png" alt="hibernación">
+                <h3>Shhh! Esta página está hibernando.</h3>
+            </div>
+            <p class="seccion-parrafo">Parece que el enlace que buscás se metió bajo las frazadas por el invierno... o directamente nunca existió.</p>
+            <p class="seccion-parrafo">No te preocupes, podés volver a la página de inicio y explorar otras secciones.</p>
+        </section>
+        <div class="construccion">
+            <img src="./img/Logos/not-found.png" class="logo-aviso" alt="contenido perdido">
+            <p class="seccion-parrafo">¿Qué está pasando...?</p>
+            <p class="seccion-parrafo parrafo-aviso"><span>Estamos preparando la cabaña: </span>Nuestro sitio todavía está en construcción y sumando nuevos destinos para cada temporada. ¡Disculpá las molestias!</p>
+            <img class="logo-aviso" src="./img/Logos/mantenimiento.png" alt="en mantenimiento">
+        </div>
+    </main>
+<!--Fin del contenido principal-->
+
+<div class="botones">
+    <a href="index.html" class="boton">Home</a>
+    <a href="nosotros.html" class="boton">Nosotros</a>
+</div>
+
+<!--Espacio para la sección de contacto-->
+    <section class="seccion-asesoramiento">
+      <div class="texto-ayuda">
+        <h3 class="subtitulo">¿Problemas o dudas con tus destinos?</h3>
+        <p class="">Contanos qué tipo de lugar, país y presupuestos buscas, y te enviamos las mejores opciones disponibles.</p>
+      </div>
+      <div >
+        <a class="boton-ayuda" href="contacto.html">SOLICITAR ASESORAMIENTO</a>
+      </div>
+    </section>
+
+<!--SECCIÓN  DE REDES SOCIALES-->    
+    <section class="seccion-redes">
+        <div class="redes-contenido">
+            <h3>Explorá más destinos en nuestras redes</h3>
+            <p>Mirá recorridos en video y fotos exclusivas de cada temporada.</p>
+            <div class="redes-botones">
+                <ul class="redes-fila">
+                    <li><a class="li-item" href="https://youtu.be/-YSyuikfIR0?si=ZTbdI22NJo0J1rrN" target="_blank"><img  src="./img/Logos/youtube.png" alt="Youtube"></a></li>
+                    <li><a class="li-item" href="https://www.instagram.com/popular/vacaciones-de-invierno-argentina/" target="_blank"><img  src="./img/Logos/instagram.png" alt="Instagram"></a></li>
+                    <li><a class="li-item" href="https://www.facebook.com/thewinterbreak/" target="_blank"><img src="./img/Logos/facebook.png" alt="Facebook"></a></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+<!--FIN DE LA SECCIÓN DE REDES SOCIALES-->
+
+    <footer class="pie">
+        <p>Winter Season 2026° - Todos los derechos reservados - Gabriel Aquino</p>
+    </footer>
+    <script src="./Scripts/temporada.js"></script>
+    <!-- Bootstrap JS -->
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-1a/pXj49ZQ1aHEmrJ+gMw1otqoVsYwlEnlD8mIfY2TV03r20Y0CN7uqx1tQogjPL" crossorigin="anonymous"></script>
+</body>
+</html>

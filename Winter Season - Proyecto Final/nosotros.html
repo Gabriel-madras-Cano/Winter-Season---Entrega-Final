@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe" crossorigin="anonymous">
+    <!--Fuentes de Google Fonts-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Trade+Winds&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Overpass:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <!--Hoja de estilos-->
+    <link rel="shortcut icon" href="./img/Logos/Winter Season-logo.png" type="image/x-icon">
+    <link rel="stylesheet" href="Estilos/styles.css">
+    <link rel="stylesheet" href="Estilos/estilos-nosotros.css">
+    <link rel="stylesheet" href="Estilos/temporadas.css">
+    <title>Nosotros</title>
+</head>
+<body>
+<!--Header y NavBar para el index (podría ser mejor pero al final lo dejé así igual jeje)-->
+    <header class="cabecera">
+        <div class="cabecera-contenedor">
+          <nav class="menu-navegacion">
+            <ul class="menu-lista">
+                <li class="menu-enlace"><a href="index.html" class="menu-enlace"> <img class="menu-icono" src="img/Logos/hogar.png" alt="Inicio">Home</a></li>
+                <li class="menu-enlace">  <a class="menu-enlace" href="reservaciones.html"> <img class="menu-icono" src="img/Logos/calendario.png" alt="Reservaciones"> Reservaciones</a></li>
+                <li class="menu-enlace">  <a class="menu-enlace activo" href="nosotros.html"> <img class="menu-icono" src="img/Logos/sobre-nosotros.png" alt="Destinos"> Nosotros</a></li>
+                <li class="menu-enlace">  <a class="menu-enlace" href="contacto.html"> <img class="menu-icono" src="img/Logos/contact-us.png" alt="Contacto"> Contacto</a></li>
+                <li> 
+                    <button class="btn-solid boton-navbar theme-primary" type="button" data-bs-toggle="menu" aria-expanded="false">
+                        TEMPORADAS
+                    </button>
+                    <div class="menu">
+                        <a class="menu-item" href="temporadas.html?estacion=invierno">INVIERNO</a>
+                        <a class="menu-item" href="temporadas.html?estacion=primavera">PRIMAVERA</a>
+                        <a class="menu-item" href="temporadas.html?estacion=verano">VERANO</a>
+                        <a class="menu-item" href="temporadas.html?estacion=otono">OTOÑO</a>
+                    </div>
+                </li>
+            </ul>
+          </nav>
+        </div>
+        <h1 class="titulo cabecera-titulo">Hotelería y Hospedaje<br> <span class="titulo-resaltar">Winter Season</span></h1>  
+    </header>
+
+<!--Espacio para la sección de "misión"-->
+    <main>
+<!--sección de Hero simple-->
+        <section class="hero-simple">
+            <h2 class="hero-titulo">Conectamos viajeros con su lugar ideal, en cada estación del año.</h2>
+            <p class="parrafo">En Winter Season©  creemos que cada temporada tiene su magia. Seleccionamos alojamientos únicos para que solo te preocupes por disfrutar.</p>
+        </section>
+
+<!--Sección de Misión y visión-->
+        <section  class="mision">
+          <div class="seccion-mision">
+            <div class="mision-texto">
+              <h2 class="mision-titulo">Nuestro objetivo es mejorar tu experiencia y que disfrutes de cada momento</h2>
+              <p class="parrafo">Trabajamos por una idea simple: viajar cambia según la época del año, y tu hospedaje debería acompañarte. Ya sea que busques una cabaña acogedora frente a la nieve en invierno, una casa cerca del mar en verano o una escapada tranquila entre flores de primavera y hojas de otoño, nos encargamos de que encuentres el espacio perfecto, verificado y sin sorpresas.</p>
+            </div>
+            <div class="mision-imagen">
+              <img src="https://i.postimg.cc/ncsJK6CY/invierno-japon.jpg" alt="Misión y visión de Winter Season">
+            </div>
+          </div>
+        <h2 class="subtitulo-valores">NUESTROS VALORES</h2>
+<!--Mini-sección de visión de la página web-->
+        <div class="mision-filas">
+            <!--Primera tarjeta-->
+            <div class="mision-item">
+              <img class="logo" src="./img/Logos/aprobado.png" alt="logo de aprobación">
+              <h3 class="mision-subtitulo">ALOJAMIENTOS VERIFICADOS</h3>
+              <p class="parrafo">Revisamos cada propiedad para asegurarnos de que lo que ves en las fotos sea exactamente lo que vas a encontrar.</p>
+            </div>
+            <!--Segunda tarjeta-->
+            <div class="mision-item">
+              <img class="logo" src="./img/Logos/atencion-al-cliente.png" alt="logo de atención al cliente">
+              <h3 class="mision-subtitulo">ATENCIÓN AL CLIENTE</h3>
+              <p class="parrafo">Nuestro equipo está disponible para ayudarte en cualquier momento y resolver tus dudas.</p>
+            </div>
+            <!--Tercera tarjeta-->
+            <div class="mision-item">
+              <img class="logo" src="./img/Logos/temporadas.png" alt="logo de climas">
+              <h3 class="mision-subtitulo">PARA CADA CLIMA</h3>
+              <p class="parrafo">Filtramos opciones equipadas para la temporada que elijas (calefacción, aire acondicionado, pileta o chimenea).</p>
+            </div>
+            <!--Cuarta tarjeta-->
+            <div class="mision-item">
+              <img class="logo" src="./img/Logos/seguro.png" alt="logo de seguridad">
+              <h3 class="mision-subtitulo">ATENCION TRANSPARENTE</h3>
+              <p class="parrafo">Ofrecemos transparencia en todos nuestros procesos para que puedas tomar decisiones informadas. Sin costos ocultos ni letras chicas.</p>
+            </div>
+        
+        </div>
+    </section>
+<!--Mini-sección de Beneficios de la página web-->
+    <section class="seccion-beneficios">
+     <div class="contenedor-beneficios">
+        <div class="encabezado-beneficios">
+          <h2>Beneficios de reservar con nosotros</h2>
+          <p>Queremos que tu única preocupación sea armar la valija.</p>
+        </div>
+
+        <div class="grilla-beneficios">
+          <div class="item-beneficio">
+            <span class="icono-beneficio">✓</span> <!--No mentiré, no sabía que podía usar signos como estos para las páginas así que lo uso unas cuantas veces-->
+            <div class="texto-beneficio">
+              <h3>Cancelación flexible</h3>
+              <p>Sabemos que los planes cambian. Modificá tu reserva sin cargos extra según la temporada.</p>
+            </div>
+          </div>
+
+          <div class="item-beneficio">
+            <span class="icono-beneficio">★</span> <!--Aquí también-->
+            <div class="texto-beneficio">
+              <h3>Descuentos por estadía larga</h3>
+              <p>Aprovechá tarifas especiales si te quedás más de una semana en invierno o verano.</p>
+            </div>
+          </div>
+
+          <div class="item-beneficio">
+            <span class="icono-beneficio">⚡</span> <!--Y aquí aunque hubiera quedado mejor...-->
+            <div class="texto-beneficio">
+              <h3>Confirmación inmediata</h3>
+              <p>Reservá en pocos clics y recibí todos los detalles del alojamiento al instante.</p>
+            </div>
+          </div>
+
+          <div class="item-beneficio">
+            <span class="icono-beneficio">💬</span> <!--Y este es el último...-->
+            <div class="texto-beneficio">
+              <h3>Guía local incluida</h3>
+              <p>Te enviamos recomendaciones de actividades y lugares para comer según la época del año.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+<!--Fin de la mini-sección de beneficios y valores-->
+
+<!--Sección de botón para ir a otra página-->
+    <div class="seccion-boton">
+      <h3 class="titulo-boton">¿Listo para tu próxima escapada?</h3>
+      <a class="boton-asesoramiento" href="reservaciones.html">VER DESTINOS</a>
+    </div>
+
+<!--Espacio para la sección de contacto-->
+    <section class="seccion-asesoramiento">
+      <div class="texto-ayuda">
+        <h3 class="subtitulo">¿Problemas o dudas con tus destinos?</h3>
+        <p class="">Contanos qué tipo de lugar, país y presupuestos buscas, y te enviamos las mejores opciones disponibles.</p>
+      </div>
+      <div >
+        <a class="boton-ayuda" href="contacto.html">SOLICITAR ASESORAMIENTO</a>
+      </div>
+    </section>
+
+<!--SECCIÓN  DE REDES SOCIALES-->    
+    <section class="seccion-redes">
+  <div class="redes-contenido">
+    <h3>Explorá más destinos en nuestras redes</h3>
+    <p>Mirá recorridos en video y fotos exclusivas de cada temporada.</p>
+    
+    <div class="redes-botones">
+      <ul class="redes-fila">
+        <li><a class="li-item" href="https://youtu.be/-YSyuikfIR0?si=ZTbdI22NJo0J1rrN" target="_blank"><img  src="./img/Logos/youtube.png" alt="Youtube"></a></li>
+        <li><a class="li-item" href="https://www.instagram.com/popular/vacaciones-de-invierno-argentina/" target="_blank"><img  src="./img/Logos/instagram.png" alt="Instagram"></a></li>
+        <li><a class="li-item" href="https://www.facebook.com/thewinterbreak/" target="_blank"><img src="./img/Logos/facebook.png" alt="Facebook"></a></li>
+      </ul>
+    </div>
+  </div>
+    </section>
+<!--FIN DE LA SECCIÓN DE REDES SOCIALES-->
+
+    <footer class="pie">
+        <p>Winter Season 2026° - Todos los derechos reservados - Gabriel Aquino</p>
+    </footer>
+    <script src="./Scripts/temporada.js"></script>
+    <!-- Bootstrap JS -->
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-1a/pXj49ZQ1aHEmrJ+gMw1otqoVsYwlEnlD8mIfY2TV03r20Y0CN7uqx1tQogjPL" crossorigin="anonymous"></script>
+</body>
+</html>

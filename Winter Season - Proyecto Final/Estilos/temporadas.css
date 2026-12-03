@@ -1,0 +1,146 @@
+@import url(styles.css);
+:root{
+    --primavera: rgb(116, 188, 9);
+    --otonio: #e08327;
+    --verano: rgb(207, 167, 4);
+}
+.tarjeta-cuerpo{
+    display: flex;
+    flex-direction: column;
+    border-radius: 10px;
+    align-items: right;
+    overflow: hidden;
+    background-color: rgb(241, 241, 241);
+    max-width: 35rem;
+    margin: 1rem;
+    padding-bottom: 1rem;
+    color: #fff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.tarjeta-cuerpo:hover{
+    transform: translateY(-4px); /* Sube apenas la tarjeta */
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+.contenedor-tarjeta-img{
+    display: grid; /* Convierte la caja en una grilla de 1 sola celda */
+    width: 100%;
+    height: 270px;
+    border-radius: 12px 12px 0 0;
+    overflow: hidden;
+}
+.contenedor-tarjeta-img img,
+.contenedor-tarjeta-img .etiqueta-flotante {
+  grid-area: 1 / 1;
+}
+.etiqueta-flotante {
+  justify-self: end;   
+  align-self: start;   
+  margin-top: 10px;
+  margin-right: 10px;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+  color: #ffffff;
+  background-color: #d9822b;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+.tarjeta-img{
+    width: 780px;
+    height: 270px;
+    margin: 0;
+    padding: 0;
+    object-fit: cover;
+}
+
+.tarjeta-info-temp{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin-top: -2rem;
+    margin-left: 1rem;
+    border-radius: 50px;
+    width: 8.7rem;
+    padding: 0rem 0.5rem;
+    justify-content: center;
+}
+.primavera{
+    background-color: var(--primavera);
+}
+.otono{
+    background-color: var(--otonio);
+}
+.invierno{
+    background-color: var(--color-principal);
+}
+.verano{
+    background-color: var(--verano);
+}
+.tarjeta-info{
+    padding-left: 1rem;
+    color: var(--color-texto);
+    margin: 0.5rem;
+}
+.tarjeta-titulo{
+    font-weight: bold;
+    font-size: 1.7rem;
+    text-align: center;
+    margin: 0.5rem auto;
+}
+.tarjeta-item span{
+    font-size: 1.25rem;
+    font-weight:600;
+}
+.tarjeta-item{
+    margin: 0.3rem auto;
+    font-size: 1rem;
+}
+
+@media (max-width: 780px){
+    .tarjeta-titulo{
+        font-size: 1.4rem;
+    }
+    .tarjeta-item span{
+        font-size: 1.1rem;
+    }
+    .tarjeta-item{
+        font-size: 0.8rem;
+    }
+    .tarjeta{
+        justify-content: center;
+        align-items: center;
+        margin: 0.5rem auto;
+    }
+}
+.tarjeta-precio{
+    margin: 0.7rem auto;
+    font-size: 1.5rem;
+    font-weight: bolder;
+    color: rgb(110, 108, 108);
+}
+.tarjeta-oferta{
+    font-style: italic;
+    color: rgb(110, 108, 108);
+    font-weight: 500;
+    font-size: 1.1rem;
+}
+.tarjeta-boton{
+    display: block;
+    justify-items: center;
+    text-align: center;
+    margin: 1rem auto;
+}
+
+
+/*CSS para el título y el botón de la página de temporadas*/
+
+.aliniar{
+    display: flex;
+    justify-content: center;
+    color: var(--color-texto);
+    margin: 1rem auto;
+    font-size: 2rem;
+    font-weight: bold;
+}
+

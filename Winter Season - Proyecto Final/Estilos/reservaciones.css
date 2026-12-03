@@ -1,0 +1,92 @@
+@import url(styles.css);
+.seccion-reservaciones{
+    margin: 1rem auto;
+}
+.titulo-reservaciones{
+    text-align:center;
+    font-size: 2.8rem;
+    color: var(--color-texto);
+    margin: 2rem auto;
+    font-weight: 600;
+}
+.aviso{
+    display: flex;
+    align-items:center;
+    justify-content:center;
+    margin: 20px;
+    gap: 20px;
+}
+.logo-aviso{
+    display: inline-block;
+    max-width: 120px;
+    height: 120px;
+    margin-right: 20px;
+}
+.aviso h3{
+    font-size: 2rem;
+    color: var(--color-texto);
+}
+.construccion{
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    justify-items: center;
+    
+}
+.construccion img{
+    margin: 1rem;
+}
+.seccion-parrafo{
+    text-align:center;
+    font-size: 1.2rem;
+    color: var(--color-texto);
+    margin: 1rem auto;
+}
+.parrafo-aviso{
+    padding: 1rem 5rem;
+    margin: 3rem;
+    background-color: rgb(113, 204, 207);
+    border-radius: 5px;
+}
+.parrafo-aviso span{
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+.botones{
+    display: flex;
+    flex-direction: row;
+    margin-top: 5rem;
+    justify-content: space-around;
+}
+.botones a:hover{
+    transform: scale(1.07);
+    transition: all 0.2s ease-in-out;
+}
+/*Media Query para la página de reservaciones*/
+@media (max-width: 780px){
+    .seccion-reservaciones{
+        margin: 0.5rem 3rem;
+    }
+    .titulo-reservaciones{
+        font-size: 2rem;
+    }
+    .aviso h3{
+        text-align: center;
+        font-size: 1.6rem;
+    }
+    .logo-aviso{
+        width: 60px;
+        height: 60px;
+    }
+    .parrafo-aviso{
+        padding: 1rem 3.5rem;
+    }
+    .seccion-parrafo{
+        font-size: 1rem;
+    }
+    .parrafo-aviso span{
+        font-size: 1.5rem;
+    }
+    .construccion img{
+        margin: 20px;
+    }
+}

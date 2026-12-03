@@ -1,0 +1,276 @@
+@import url(styles.css);
+.hero-simple{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    padding: 2rem;
+    justify-content: center;
+    align-items: center;
+    margin: 2rem auto;
+}
+.mision{
+    background-color: rgb(254, 252, 247);
+    margin: 1rem 4rem;
+    border-radius: 5px;
+}
+.hero-titulo, .mision-titulo, .parrafo{
+    color: var(--color-texto);
+}
+.hero-titulo{
+    font-size: 2.7rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+}
+.mision-titulo{
+    font-size: 2rem;
+    text-align: left;
+    font-weight: bold;
+    margin-bottom: 1rem;
+}
+.parrafo{
+    font-size: 1.1rem;
+    text-align: left;
+    line-height: 1.6;
+    margin: .5rem;
+}
+.mision-imagen img{
+    max-width: 600px;
+    height: 360px;
+    border-radius: 5px;
+}
+.seccion-mision{
+    display: flex;
+    flex-direction: row;
+    gap: 3rem;
+    text-align: center;
+    padding: 2rem;
+    justify-content: center;
+    align-items: center;
+
+}
+.subtitulo-valores{
+    text-align: center;
+    font-size: 2.8rem;
+    font-weight: 700;
+    margin: 0.5rem auto;
+    color: var(--color-texto);
+}
+/*CSS de la minisección de los valores (o tarjetas)*/
+.mision-filas{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+    text-align: center;
+    padding: 1rem;
+    justify-content: center;
+    align-items: stretch;
+}
+.mision-item{
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem;
+    gap: 1rem;
+    margin: 1rem;
+    border: 1px solid #f0f0f0;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    border-radius: 5px;
+}
+.mision-item .parrafo{
+    font-size: 1rem;
+    font-weight: 300;
+}
+.mision-subtitulo{
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+    color: var(--color-texto);
+}
+.logo{
+    width: 80px;
+    height: auto;
+    margin: 2rem;
+    display: inline-block;
+    justify-content: center;
+    align-items: center;
+}
+@media (max-width: 1024px) {
+    .subtitulo-valores{
+        font-size: 2.1rem;
+    }
+    .mision-titulo{
+        font-size: 1.8rem;
+        text-align: center;
+    }
+    .seccion-mision{
+        flex-direction: column;
+        margin: 1rem auto; 
+    }
+     .mision-subtitulo{
+        font-size: 1.2rem;
+    }
+    .mision-item .parrafo{
+        font-size: .9rem;
+    }
+    .mision-filas{
+        grid-template-columns: repeat(2, 1fr);
+        text-align: center;
+    }
+}
+
+.seccion-boton{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 2rem auto;
+    background-color: salmon;
+    padding: 3rem 15rem;
+    border-radius: 5px;
+    text-align: center;
+}
+.titulo-boton{
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+}
+.boton-asesoramiento{
+    background-color: var(--color-texto);
+    color: rgb(255, 255, 255);
+    padding: 0.75rem 1.5rem;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+.boton-asesoramiento:hover{
+    background-color: bisque;
+    transition: all 0.2s ease;
+    transform: scale(1.07);
+    color: var(--color-texto);
+}
+
+/*CSS para la sección de beneficios*/
+
+.seccion-beneficios {
+  background-color: #f9f6f0; 
+  padding: 60px 20px;
+  border-top: 1px solid #ece6db;
+}
+
+.contenedor-beneficios {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.encabezado-beneficios {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.encabezado-beneficios h2 {
+  font-size: 2rem;
+  color: #2c2c2c;
+  margin-bottom: 10px;
+}
+
+.encabezado-beneficios p {
+  color: #666666;
+  font-size: 1.1rem;
+}
+
+
+.grilla-beneficios {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+}
+
+.item-beneficio {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.icono-beneficio {
+  background-color: #d47a46; 
+  color: #ffffff;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  flex-shrink: 0; 
+}
+
+.texto-beneficio h3 {
+  font-size: 1.15rem;
+  color: #2c2c2c;
+  margin: 0 0 6px 0;
+}
+
+.texto-beneficio p {
+  font-size: 0.95rem;
+  color: #555555;
+  margin: 0;
+  line-height: 1.5;
+}
+
+/*Media Query para la página web de "Nosotros" */
+@media (max-width: 1024px){
+    .seccion-boton{
+        padding: 3rem 5rem;
+    }
+    .titulo-boton{
+        font-size: 1.7rem;
+    }
+}
+
+
+
+
+
+@media (max-width: 768px) {
+    .seccion-mision{
+        flex-direction: column-reverse;
+        margin: 1rem auto;
+    }
+    .hero-titulo{
+        font-size: 1.8rem;
+    }
+    .mision-titulo{
+        font-size: 1.35rem;
+        text-align: center;
+    }
+    .mision-subtitulo{
+        font-size: 1.2rem;
+    }
+    .mision-item .parrafo{
+        font-size: .8rem;
+        text-align: center;
+    }
+    .subtitulo-valores{
+        font-size: 1.8rem;
+    }
+    .mision-imagen img{
+        max-width: 100%;
+        height: auto;
+    }
+    .mision-filas{
+        grid-template-columns: repeat(1, 1fr);
+    }
+    .seccion-boton{
+        padding: 2rem 5rem;
+    }
+    .titulo-boton{
+        font-size: 1.45rem;
+    }
+    .grilla-beneficios {
+    grid-template-columns: 1fr;
+    }
+}
+/*Fin del Media Query...*/
+

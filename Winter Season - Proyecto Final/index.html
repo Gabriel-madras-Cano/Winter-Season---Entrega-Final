@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe" crossorigin="anonymous">
+    <!--Fuentes de Google Fonts-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Trade+Winds&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Overpass:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <!--Hoja de estilos-->
+    <link rel="shortcut icon" href="./img/Logos/Winter Season-logo.png" type="image/x-icon">
+    <link rel="stylesheet" href="Estilos/styles.css">
+    <link rel="stylesheet" href="Estilos/temporadas.css">
+    <title>Inicio</title>
+</head>
+<body>
+<!--Header y NavBar para el index (podría ser mejor pero no sé como hacerlo todavía)-->
+    <header class="cabecera">
+        <div class="cabecera-contenedor">
+          <nav class="menu-navegacion">
+            <ul class="menu-lista">
+                <li class="menu-enlace"><a href="index.html" class="menu-enlace activo"> <img class="menu-icono" src="img/Logos/hogar.png" alt="Inicio">Home</a></li>
+                <li class="menu-enlace">  <a class="menu-enlace" href="reservaciones.html"> <img class="menu-icono" src="img/Logos/calendario.png" alt="Reservaciones"> Reservaciones</a></li>
+                <li class="menu-enlace">  <a class="menu-enlace" href="nosotros.html"> <img class="menu-icono" src="img/Logos/sobre-nosotros.png" alt="Destinos"> Nosotros</a></li>
+                <li class="menu-enlace">  <a class="menu-enlace" href="contacto.html"> <img class="menu-icono" src="img/Logos/contact-us.png" alt="Contacto"> Contacto</a></li>
+                <li> 
+                    <button class="btn-solid boton-navbar theme-primary" type="button" data-bs-toggle="menu" aria-expanded="false">
+                        TEMPORADAS
+                    </button>
+                    <div class="menu">
+                        <a class="menu-item" href="temporadas.html?estacion=invierno">INVIERNO</a>
+                        <a class="menu-item" href="temporadas.html?estacion=primavera">PRIMAVERA</a>
+                        <a class="menu-item" href="temporadas.html?estacion=verano">VERANO</a>
+                        <a class="menu-item" href="temporadas.html?estacion=otono">OTOÑO</a>
+                    </div>
+                </li>
+            </ul>
+          </nav>
+        </div>
+        <h1 class="titulo cabecera-titulo">Hotelería y Hospedaje<br> <span class="titulo-resaltar">Winter Season</span></h1>  
+    </header>
+
+    <!--Recomendados para la temporada de Primavera-->
+    <div class="segundo-título">
+      <img class="logo-png" src="./img/Logos/primavera-sakura.png" alt="sakura">
+      <p class="titulo-recomendados titulo">
+        RECOMDEDADOS DE TEMPORADA PARA TU PRIMAVERA
+      </p>
+      <img class="logo-png" src="./img/Logos/primavera-sakura.png" alt="sakura">
+    </div>
+    <section class="contenedor-recomendaciones"> <!--Sección para las tarjetas con las recomendaciones de la temporada-->
+      <div class="tarjeta">
+        <div class="tarjeta-cuerpo">
+          <div class="contenedor-tarjeta-img">
+            <img class="tarjeta-img" src="./img/Alquileres/Primavera/primavera1.jpg" alt="Higashiyama-ku">
+          </div>
+          
+          <div class="tarjeta-info-temp primavera">
+            <p>Primavera</p><img src="./img/Logos/primavera-sakura.png" class="logo-png" alt="sakura">
+          </div>
+          <div class="tarjeta-info">
+              <h4 class="tarjeta-titulo">Loft Jardines de Kioto</h4>
+              <ul class="tarjeta-lista">
+                <li class="tarjeta-item"><span>Kioto, Japón </span> - Distrito de Higashiyama (a 5 minutos a pie del templo Kiyomizu-dera).</li>
+                <li class="tarjeta-item">Edificio boutique de arquitectura tradicional renovada.</li>
+                <li class="tarjeta-item">Hasta 2 huéspedes (1 baño estilo japonés con bañera de madera hinoki).</li>
+                <li class="tarjeta-item"> Con vista directa a un parque de cerezos en flor, climatización inteligente.</li>
+                <li class="tarjeta-item">Incluye una cocina minimalista equipada, lavadora-secadora y Wi-Fi.</li>
+              </ul>
+              <p class="tarjeta-precio">USD 185/por noche</p>
+              <p class="tarjeta-oferta">(Oferta de primavera: 15% de descuento en estadías de 5 noches o más. Incluye limpieza final).</p>
+          </div>
+          <div class="tarjeta-boton">
+            <a href="reservaciones.html" class="boton">RESERVAR</a>
+          </div>
+        </div>
+      </div>
+      <div class="tarjeta">
+        <div class="tarjeta-cuerpo">
+          <img class="tarjeta-img" src="./img/Alquileres/Primavera/primavera2.jpg" alt="Casa Canal de los Tulipanes">
+          <div class="tarjeta-info-temp primavera">
+            <p>Primavera</p><img src="./img/Logos/primavera-sakura.png" class="logo-png" alt="sakura">
+          </div>
+          <div class="tarjeta-info">
+              <h4 class="tarjeta-titulo">Casa Canal de los Tulipanes</h4>
+              <ul class="tarjeta-lista">
+                <li class="tarjeta-item"><span>Ámsterdam, Países Bajos </span> - Barrio Jordaan, frente al canal Prinsengracht.</li>
+                <li class="tarjeta-item">Casa histórica estrecha de 3 niveles con fachada clásica de ladrillo.</li>
+                <li class="tarjeta-item">Hasta 4 huéspedes (2 habitaciones, 1 baño completo y 1 toilette).</li>
+                <li class="tarjeta-item">Grandes ventanales con vista al canal, cocina moderna integrada.</li>
+                <li class="tarjeta-item">Smart TV y préstamo de 2 bicicletas de paseo.</li>
+              </ul>
+              <p class="tarjeta-precio">USD 230/por noche</p>
+              <p class="tarjeta-oferta">(Con oferta de temporada: USD 1.450/semana. Incluye impuestos locales y limpieza).</p>
+          </div>
+          <div class="tarjeta-boton">
+            <a href="reservaciones.html" class="boton">RESERVAR</a>
+          </div>
+        </div>
+      </div>
+      <div class="tarjeta">
+        <div class="tarjeta-cuerpo">
+          <img class="tarjeta-img" src="./img/Alquileres/Primavera/primavera3.jpg" alt="Terrazas de la Toscana">
+          <div class="tarjeta-info-temp primavera">
+            <p>Primavera</p><img src="./img/Logos/primavera-sakura.png" class="logo-png" alt="sakura">
+          </div>
+          <div class="tarjeta-info">
+              <h4 class="tarjeta-titulo">Villa Terrazas de la Toscana</h4>
+              <ul class="tarjeta-lista">
+                <li class="tarjeta-item"><span>San Gimignano, Toscana, Italia </span> - Zona rural panorámica.</li>
+                <li class="tarjeta-item">Casa de campo restaurada de piedra con techo de tejas (planta baja y primer piso).</li>
+                <li class="tarjeta-item">Hasta 6 huéspedes (3 habitaciones, 2 baños).</li>
+                <li class="tarjeta-item">Vista a los viñedos verdes, jardín amplio con olivos, cocina rústica completa.</li>
+                <li class="tarjeta-item">Parrilla exterior de piedra y estacionamiento privado gratuito.</li>
+              </ul>
+              <p class="tarjeta-precio">USD 260/por noche</p>
+              <p class="tarjeta-oferta">(Oferta de primavera: 20% de descuento con estadías mínimas de 3 noches).</p>
+          </div>
+          <div class="tarjeta-boton">
+            <a href="reservaciones.html" class="boton">RESERVAR</a>
+          </div>
+        </div>
+      </div>
+      <div class="tarjeta">
+        <div class="tarjeta-cuerpo">
+          <img class="tarjeta-img" src="./img/Alquileres/Primavera/primavera4.jfif" alt="Balcón de Montmartre">
+          <div class="tarjeta-info-temp primavera">
+            <p>Primavera</p><img src="./img/Logos/primavera-sakura.png" class="logo-png" alt="sakura">
+          </div>
+          <div class="tarjeta-info">
+              <h4 class="tarjeta-titulo">Departamento de Montmartre</h4>
+              <ul class="tarjeta-lista">
+                <li class="tarjeta-item"><span>París, Francia </span> - Distrito 18, Montmartre (a 3 cuadras de la Basílica del Sagrado Corazón).</li>
+                <li class="tarjeta-item">Edificio clásico estilo Haussmann (4to piso con ascensor).</li>
+                <li class="tarjeta-item">Hasta 3 huéspedes (1 habitación principal + sofá cama en living, 1 baño).</li>
+                <li class="tarjeta-item">Balcón ideal para desayunar al aire libre, pisos de parqué, luz natural todo el día.</li>
+                <li class="tarjeta-item">Cocina equipada y cafetera espresso y Wi-Fi.</li>
+              </ul>
+              <p class="tarjeta-precio">USD 210/por noche</p>
+              <p class="tarjeta-oferta">(Oferta de primavera: 15% de descuento para parejas. Incluye ropa blanca y limpieza final).</p>
+          </div>
+          <div class="tarjeta-boton">
+            <a href="reservaciones.html" class="boton">RESERVAR</a>
+          </div>
+        </div>
+      </div>
+    </section>
+    </div>
+    <!--Fin de la sección de Recomendaciones de la Temporada-->
+    <!--Sección de Populares-->
+    <main>
+
+      <!-- Carrusel de temporadas -->
+      <section>
+            <div>
+                <div id="carouselExample" class="carousel carousel-overlay slide" data-bs-ride="carousel" data-bs-interval="1000">
+                  <div class="carousel-inner rounded-5">
+                    <div class="carousel-item active">
+                       <div class="carrusel-columna img-1">
+                          <div class="carrusel-texto">
+                            <h3 class="carrusel-titulo" >Invierno</h3>
+                            <p>Disfruta de la nieve y las montañas en invierno.</p>
+                            <p>Todo depende de dónde quieras ir, con quien buscas compartir y lo que quieras hacer.</p>
+                            <p>Acaso no es el invierno la temporada más hermosa para compartir recuerdos?</p>
+                            <a href="temporadas.html?estacion=invierno" class="boton-navbar">IR A INVIERNO</a>
+                          </div>
+                        </div>
+                      </div>
+                    <div class="carousel-item">
+                  <div class="carrusel-columna img-2">
+                    <div class="carrusel-texto">
+                        <h3>Primavera</h3>
+                        <p>Explora la belleza de la naturaleza en primavera en Japón.</p>
+                        <p>Durante esta hermosa temporada, su país se transforma con el florecimiento de los cerezos de sakura.</p>
+                        <p>Disfruta de los paisajes despejados frente al Monte Fuji y paseos junto a ríos y templos históricos.</p>
+                        <a href="temporadas.html?estacion=primavera" class="boton-navbar">IR A PRIMAVERA</a>
+                      </div>
+                  </div>
+                </div>
+                <div class="carousel-item">
+                  <div class="carrusel-columna img-3">
+                    <div class="carrusel-texto">
+                       <h3>Verano</h3>
+                        <p>Relájate en la playa y disfruta del sol en verano.</p>
+                        <p>El verano es la temporada perfecta para disfrutar de la playa, el sol y el mar.</p>
+                        <p>Ya sea que busques aventuras acuáticas, deportes al aire libre o simplemente</p>
+                        <a href="temporadas.html?estacion=verano" class="boton-navbar">IR A VERANO</a>
+                        </div>
+                  </div>
+                </div>
+              <div class="carousel-item">
+                <div class="carrusel-columna img-4">
+                  <div class="carrusel-texto">
+                    <h3>Otoño</h3>
+                    <p>Disfruta de los colores vibrantes de la naturaleza en otoño.</p>
+                    <p>El otoño es la temporada perfecta para disfrutar de los paisajes naturales y los colores vibrantes de las hojas.</p>
+                    <p>Chocolate caliente, sabores reconfortantes, fragancias agridulces y caminatas tranquilas.</p>
+                    <a href="temporadas.html?estacion=otono" class="boton-navbar">IR A OTOÑO</a>
+                  </div>
+               </div>
+             </div>
+            </div>
+            <div class="carousel-overlay-controls">
+              <div>
+                <button class="btn-icon btn-sm btn-subtle theme-secondary" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+                  <span class="carousel-icon-prev" aria-hidden="true"></span>
+                  <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="btn-icon btn-sm btn-subtle theme-secondary" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+                  <span class="carousel-icon-next" aria-hidden="true"></span>
+                  <span class="visually-hidden">Next</span>
+                  </button>
+              </div>
+                <div class="carousel-indicators">
+                  <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                  <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                  <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                  <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="3" aria-label="Slide 4"></button>
+                </div>
+              </div>
+            </div>
+          </div>
+      </section>
+      <!-- Fin de la sección del carrusel -->
+
+      <div  class="contenedor"> <!--Mini espacio y separador para la sección de populares-->
+            <h2 class="contenedor-titulo"><span class="titulo-resaltar">WINTER SEASON</span> <br> TU SITIO WEB PARA TUS DESTINOS Y VACACIONES</h2>
+            <p class="parrafo">No importa dónde vayas, elije con nosotros los destinos para tus próximas vacaciones. Solo disfruta tu estadía y olvídate de los problemas. Trabajamos para que tu experiencia sea inolvidable.</p>
+            <p class="parrafo">Somos una empresa dedicada a ofrecer las mejores experiencias de vacaciones en destinos en cualquier temporada. Nuestro equipo de profesionales está comprometido a hacer que cada momento de tu viaje sea special.</p>
+      </div>
+      <section class="seccion-favoritos">
+        <div class="separador">
+          <h3 class="subtitulo-recomendaciones">RECOMENDACIONES</h3>
+          <p class="separador-texto">No sabes dónde comenzar? Aquí verás las mejores opciones y elije tu destino!</p>
+        </div>
+        <div class="contenedor-recomendaciones">
+          <div class="tarjeta">
+            <div class="tarjeta-cuerpo">
+              <div class="contenedor-tarjeta-img">
+                <img class="tarjeta-img" src="https://i.postimg.cc/gjCv5Nw0/favorito1.png" alt="Casa Acantilado">
+                <span class="etiqueta-flotante popular">★ Más reservada</span>
+              </div>
+              <div class="tarjeta-info-temp otono">
+                <p>Otoño</p><img src="./img/Logos/otonio.png" class="logo-png" alt="otono">
+              </div>
+              <div class="tarjeta-info">
+                <h4 class="tarjeta-titulo">Casa Acantilado del Egeo</h4>
+                <ul class="tarjeta-lista">
+                  <li class="tarjeta-item"><span>Oia, Santorini, Grecia </span> - Zona del acantilado con vista directa a la caldera.</li>
+                  <li class="tarjeta-item">Villa tradicional cicládica excavada en la roca volcánica (2 niveles).</li>
+                  <li class="tarjeta-item">Hasta 4 huéspedes (2 habitaciones en suite, 2 baños).</li>
+                  <li class="tarjeta-item">Piscina infinita privada climatizada, terraza panorámica blanca.</li>
+                  <li class="tarjeta-item">Aire acondicionado, cocina equipada y Wi-Fi.</li>
+                </ul>
+              <p class="tarjeta-precio">USD 390/por noche</p>
+              <p class="tarjeta-oferta">(Incluye desayuno continental diario y limpieza).</p>
+          </div>
+          <div class="tarjeta-boton">
+            <a href="reservaciones.html" class="boton">RESERVAR</a>
+          </div>
+        </div>
+          </div>
+          <div class="tarjeta">
+            <div class="tarjeta-cuerpo">
+              <div class="contenedor-tarjeta-img">
+                <img class="tarjeta-img" src="./img/Alquileres/Otonio/otonio2.jpg" alt="Penthouse NY">
+                <span class="etiqueta-flotante popular">★ Más reservada</span>
+              </div>
+              <div class="tarjeta-info-temp otono">
+                <p>Otoño</p><img src="./img/Logos/otonio.png" class="logo-png" alt="otono">
+              </div>
+              <div class="tarjeta-info">
+                <h4 class="tarjeta-titulo">Penthouse Skyline Manhattan</h4>
+                <ul class="tarjeta-lista">
+                  <li class="tarjeta-item"><span>Nueva York, E.E.U.U. </span> - Midtown Manhattan (a 2 cuadras de Bryant Park).</li>
+                  <li class="tarjeta-item">Rascacielos moderno de cristal con conserjería y seguridad 24hs.</li>
+                  <li class="tarjeta-item">Hasta 4 huéspedes (piso 32 con ascensor privado, 2 habitaciones, 2 baños y medio).</li>
+                  <li class="tarjeta-item">Balcón privado en altura, gimnasio en el edificio.</li>
+                  <li class="tarjeta-item">Cocina gourmet y sistema de domótica.</li>
+                </ul>
+              <p class="tarjeta-precio">USD 450/por noche</p>
+              <p class="tarjeta-oferta">(Estadía mínima de 3 noches. Impuestos incluidos).</p>
+          </div>
+          <div class="tarjeta-boton">
+            <a href="reservaciones.html" class="boton">RESERVAR</a>
+          </div>
+        </div>
+          </div>
+      <div class="tarjeta">
+        <div class="tarjeta-cuerpo">
+          <div class="contenedor-tarjeta-img">
+            <img class="tarjeta-img" src="./img/Alquileres/Primavera/primavera6.jpg" alt="Higashiyama-ku">
+          <span class="etiqueta-flotante popular">★ Mejor Calificado</span>
+          </div>
+          <div class="tarjeta-info-temp primavera">
+            <p>Primavera</p><img src="./img/Logos/primavera-sakura.png" class="logo-png" alt="sakura">
+          </div>
+          <div class="tarjeta-info">
+              <h4 class="tarjeta-titulo">Villa Esmeralda sobre el Agua</h4>
+              <ul class="tarjeta-lista">
+                <li class="tarjeta-item"><span>Bora Bora, Polinesia Francesa </span> - Laguna privada Motu Piti Aau.</li>
+                <li class="tarjeta-item">Bungalow de madera exótica y techo de hojas de pandanus construido sobre pilotes en el mar.</li>
+                <li class="tarjeta-item">Hasta 2 huéspedes (1 suite principal amplia, 1 baño).</li>
+                <li class="tarjeta-item">Deck solárium con reposeras, aire acondicionado y servicio de traslado en bote.</li>
+                <li class="tarjeta-item">Incluye cocina diaria, Wi-Fi y cenas privadas.</li>
+              </ul>
+              <p class="tarjeta-precio">USD 520/por noche</p>
+              <p class="tarjeta-oferta">(Incluye equipo de snorkel, kayaks y equipo de buceo).</p>
+          </div>
+          <div class="tarjeta-boton">
+            <a href="reservaciones.html" class="boton">RESERVAR</a>
+          </div>
+        </div>
+      </div>
+      <div class="tarjeta">
+        <div class="tarjeta-cuerpo">
+          <div class="contenedor-tarjeta-img">
+            <img class="tarjeta-img" src="./img/Alquileres/Invierno/invierno1.jpg" alt="Higashiyama-ku">
+          <span class="etiqueta-flotante popular">★ Favoritos del Frío</span>
+          </div>
+          <div class="tarjeta-info-temp invierno">
+            <p>Invierno</p><img src="./img/Logos/invierno.png" class="logo-png" alt="sakura">
+          </div>
+          <div class="tarjeta-info">
+              <h4 class="tarjeta-titulo">Refugio Alpino ''El Mirador''</h4>
+              <ul class="tarjeta-lista">
+                <li class="tarjeta-item"><span>Zermatt, Suiza </span> - Barrio Winkelmatten (a 300 metros del teleférico Matterhorn Express).</li>
+                <li class="tarjeta-item">Chalet alpino tradicional de madera y piedra de 3 niveles.</li>
+                <li class="tarjeta-item">Hasta 6 huéspedes (3 habitaciones, 2 baños).</li>
+                <li class="tarjeta-item">Calefacción central por losa radiante, chimenea a leña, sala guarda-esquíes con secador de botas.</li>
+                <li class="tarjeta-item">Balcón panorámico y cocina equipada.</li>
+              </ul>
+              <p class="tarjeta-precio">USD 320/por noche</p>
+              <p class="tarjeta-oferta">(Estadía mínima de 3 noches. Incluye leña y servicio de limpieza).</p>
+          </div>
+          <div class="tarjeta-boton">
+            <a href="reservaciones.html" class="boton">RESERVAR</a>
+          </div>
+        </div>
+      </div>
+        </div>
+      </section>
+    </main> 
+    <!--Fin de la sección de recomendados y populares-->
+    <!--Espacio para la sección de contacto-->
+    <section class="seccion-asesoramiento">
+      <div class="texto-ayuda">
+        <h3 class="subtitulo">¿Problemas o dudas con tus destinos?</h3>
+        <p class="">Contanos qué tipo de lugar, país y presupuestos buscas, y te enviamos las mejores opciones disponibles.</p>
+      </div>
+      <div >
+        <a class="boton-ayuda" href="contacto.html">SOLICITAR ASESORAMIENTO</a>
+      </div>
+    </section>
+
+<!--SECCIÓN  DE REDES SOCIALES-->    
+<section class="seccion-redes">
+  <div class="redes-contenido">
+    <h3>Explorá más destinos en nuestras redes</h3>
+    <p>Mirá recorridos en video y fotos exclusivas de cada temporada.</p>
+    
+    <div class="redes-botones">
+      <ul class="redes-fila">
+        <li><a class="li-item" href="https://youtu.be/-YSyuikfIR0?si=ZTbdI22NJo0J1rrN" target="_blank"><img  src="./img/Logos/youtube.png" alt="Youtube"></a></li>
+        <li><a class="li-item" href="https://www.instagram.com/popular/vacaciones-de-invierno-argentina/" target="_blank"><img  src="./img/Logos/instagram.png" alt="Instagram"></a></li>
+        <li><a class="li-item" href="https://www.facebook.com/thewinterbreak/" target="_blank"><img src="./img/Logos/facebook.png" alt="Facebook"></a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+<!--FIN DE LA SECCIÓN DE REDES SOCIALES-->
+
+<footer class="pie">
+        <p>Winter Season 2026° - Todos los derechos reservados - Gabriel Aquino</p>
+    </footer>
+    <script src="./Scripts/temporada.js"></script>
+    <!-- Bootstrap JS -->
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-1a/pXj49ZQ1aHEmrJ+gMw1otqoVsYwlEnlD8mIfY2TV03r20Y0CN7uqx1tQogjPL" crossorigin="anonymous"></script>
+</body>
+</html>
